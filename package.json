@@ -6,7 +6,14 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "seed": "npx tsx scripts/seed.ts",
+    "seed:google": "npx tsx scripts/seed.ts google",
+    "seed:specialties": "npx tsx scripts/seed.ts specialties"
   },
   "dependencies": {
     "@base-ui/react": "^1.3.0",
